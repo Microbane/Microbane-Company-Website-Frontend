@@ -1,0 +1,715 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Round');
+
+.mob-page-container {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.mob-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.mob-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mob-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  animation: mobFadeInUp 0.8s ease-out;
+}
+
+.mob-hero-gradient {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mob-hero-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  animation: mobFadeInUp 0.8s ease-out 0.2s both;
+}
+
+.mob-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: mobFadeInUp 0.8s ease-out 0.4s both;
+}
+
+.mob-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.mob-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.mob-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: mobFloat 6s infinite;
+}
+
+.mob-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.mob-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.mob-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.mob-services-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.mob-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mob-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.mob-section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.mob-section-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.mob-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mob-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mob-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.15);
+}
+
+.mob-service-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  margin-bottom: 20px;
+}
+
+.mob-service-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.mob-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.mob-service-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.mob-service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.mob-feature-item {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mob-feature-check {
+  color: #41ef22;
+  font-size: 1.1rem;
+}
+
+.mob-learn-more-btn {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.mob-learn-more-btn:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateX(5px);
+}
+
+.mob-learn-more-btn .material-icons-round {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.mob-learn-more-btn:hover .material-icons-round {
+  transform: translateX(3px);
+}
+
+.mob-platforms-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.mob-platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mob-platform-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.mob-platform-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.mob-platform-icon .material-icons-round {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #5973c1;
+}
+
+.mob-platform-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.mob-platform-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.mob-stat {
+  text-align: center;
+}
+
+.mob-stat-value {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #5973c1;
+}
+
+.mob-stat-label {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.mob-technologies-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.mob-technologies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.mob-tech-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.mob-tech-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(89, 115, 193, 0.1);
+}
+
+.mob-tech-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: #5973c1;
+}
+
+.mob-tech-info {
+  flex: 1;
+}
+
+.mob-tech-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1a1a2e;
+}
+
+.mob-tech-category {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.mob-level-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.mob-level-badge.expert {
+  background: #e8f5e9;
+  color: #41ef22;
+}
+
+.mob-level-badge.advanced {
+  background: #e3f2fd;
+  color: #5973c1;
+}
+
+.mob-portfolio-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.mob-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mob-portfolio-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.mob-portfolio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.mob-portfolio-icon .material-icons-round {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #5973c1;
+}
+
+.mob-portfolio-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1a1a2e;
+}
+
+.mob-portfolio-category {
+  color: #41ef22;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.mob-portfolio-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.mob-platform-badges {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.mob-platform-badge {
+  padding: 4px 12px;
+  background: white;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5973c1;
+}
+
+.mob-benefits-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.mob-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mob-benefit-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.mob-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.mob-benefit-icon .material-icons-round {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #5973c1;
+}
+
+.mob-benefit-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.mob-benefit-stat {
+  margin: 20px 0;
+  padding: 10px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 15px;
+  color: white;
+}
+
+.mob-stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  display: block;
+}
+
+.mob-stat-desc {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.mob-benefit-description {
+  color: #666;
+  line-height: 1.5;
+}
+
+.mob-process-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.mob-process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mob-process-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.mob-process-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.mob-process-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #5973c1;
+  opacity: 0.3;
+  margin-bottom: 15px;
+}
+
+.mob-process-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+.mob-process-description {
+  color: #666;
+  line-height: 1.5;
+}
+
+.mob-cta-section {
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.mob-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mob-cta-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.mob-cta-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+}
+
+.mob-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mob-primary-btn,
+.mob-secondary-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.mob-primary-btn {
+  background: white;
+  color: #5973c1;
+}
+
+.mob-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.mob-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.mob-secondary-btn:hover {
+  background: white;
+  color: #5973c1;
+  transform: translateY(-2px);
+}
+
+@keyframes mobFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mobFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .mob-hero-title {
+    font-size: 3rem;
+  }
+  
+  .mob-section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .mob-hero-section {
+    padding: 80px 20px;
+  }
+  
+  .mob-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .mob-hero-description {
+    font-size: 1rem;
+  }
+  
+  .mob-section-title {
+    font-size: 1.8rem;
+  }
+  
+  .mob-services-grid,
+  .mob-portfolio-grid,
+  .mob-benefits-grid,
+  .mob-process-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .mob-platforms-grid,
+  .mob-technologies-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .mob-cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .mob-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .mob-primary-btn,
+  .mob-secondary-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .mob-platform-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mob-hero-section {
+    padding: 60px 20px;
+  }
+  
+  .mob-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .mob-service-card,
+  .mob-platform-card,
+  .mob-tech-card,
+  .mob-portfolio-card,
+  .mob-benefit-card,
+  .mob-process-card {
+    padding: 20px;
+  }
+  
+  .mob-stat-number {
+    font-size: 1.5rem;
+  }
+}

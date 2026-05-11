@@ -1,0 +1,650 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Round');
+
+.cld-page-container {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.cld-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.cld-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cld-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  animation: cldFadeInUp 0.8s ease-out;
+}
+
+.cld-hero-gradient {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cld-hero-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  animation: cldFadeInUp 0.8s ease-out 0.2s both;
+}
+
+.cld-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: cldFadeInUp 0.8s ease-out 0.4s both;
+}
+
+.cld-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.cld-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.cld-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: cldFloat 6s infinite;
+}
+
+.cld-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.cld-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.cld-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.cld-services-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.cld-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cld-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cld-section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.cld-section-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cld-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cld-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cld-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.15);
+}
+
+.cld-service-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cld-service-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.cld-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.cld-service-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.cld-service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.cld-feature-item {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cld-feature-check {
+  color: #41ef22;
+  font-size: 1.1rem;
+}
+
+.cld-learn-more-btn {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cld-learn-more-btn:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateX(5px);
+}
+
+.cld-learn-more-btn .material-icons-round {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.cld-learn-more-btn:hover .material-icons-round {
+  transform: translateX(3px);
+}
+
+.cld-platforms-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.cld-platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cld-platform-card {
+  text-align: center;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cld-platform-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(89, 115, 193, 0.2);
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+}
+
+.cld-platform-card:hover .cld-platform-name,
+.cld-platform-card:hover .cld-platform-description {
+  color: white;
+}
+
+.cld-platform-card:hover .cld-platform-icon .material-icons-round {
+  color: white;
+}
+
+.cld-platform-icon .material-icons-round {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #5973c1;
+  transition: color 0.3s ease;
+}
+
+.cld-platform-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+  transition: color 0.3s ease;
+}
+
+.cld-platform-description {
+  font-size: 0.9rem;
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.cld-benefits-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.cld-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cld-benefit-card {
+  background: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cld-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(89, 115, 193, 0.2);
+}
+
+.cld-benefit-icon .material-icons-round {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #5973c1;
+}
+
+.cld-benefit-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.cld-benefit-stat {
+  margin: 20px 0;
+  padding: 15px;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  border-radius: 15px;
+  color: white;
+}
+
+.cld-stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  display: block;
+}
+
+.cld-stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.cld-benefit-description {
+  color: #666;
+  line-height: 1.5;
+}
+
+.cld-usecases-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.cld-usecases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cld-usecase-card {
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.cld-usecase-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.cld-usecase-icon .material-icons-round {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #5973c1;
+}
+
+.cld-usecase-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+.cld-usecase-description {
+  color: #666;
+  line-height: 1.5;
+}
+
+.cld-comparison-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.cld-comparison-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.cld-comparison-card {
+  padding: 40px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.cld-comparison-card.cld-traditional {
+  border: 2px solid #ff6b6b;
+}
+
+.cld-comparison-card.cld-cloud {
+  border: 2px solid #41ef22;
+}
+
+.cld-comparison-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.cld-comparison-card.cld-traditional .cld-comparison-title {
+  color: #ff6b6b;
+}
+
+.cld-comparison-card.cld-cloud .cld-comparison-title {
+  color: #41ef22;
+}
+
+.cld-comparison-list {
+  list-style: none;
+}
+
+.cld-comparison-list li {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #555;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cld-close-icon {
+  color: #ff6b6b;
+  font-size: 1.2rem;
+}
+
+.cld-check-icon {
+  color: #41ef22;
+  font-size: 1.2rem;
+}
+
+.cld-cta-section {
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cld-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cld-cta-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.cld-cta-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+}
+
+.cld-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cld-primary-btn,
+.cld-secondary-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.cld-primary-btn {
+  background: white;
+  color: #5973c1;
+}
+
+.cld-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.cld-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.cld-secondary-btn:hover {
+  background: white;
+  color: #5973c1;
+  transform: translateY(-2px);
+}
+
+@keyframes cldFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cldFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .cld-hero-title {
+    font-size: 3rem;
+  }
+  
+  .cld-section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cld-hero-section {
+    padding: 80px 20px;
+  }
+  
+  .cld-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .cld-hero-description {
+    font-size: 1rem;
+  }
+  
+  .cld-section-title {
+    font-size: 1.8rem;
+  }
+  
+  .cld-services-grid,
+  .cld-benefits-grid,
+  .cld-usecases-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .cld-platforms-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+  }
+  
+  .cld-comparison-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .cld-comparison-card {
+    padding: 30px;
+  }
+  
+  .cld-cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .cld-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .cld-primary-btn,
+  .cld-secondary-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cld-hero-section {
+    padding: 60px 20px;
+  }
+  
+  .cld-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .cld-service-card,
+  .cld-benefit-card,
+  .cld-usecase-card,
+  .cld-platform-card,
+  .cld-comparison-card {
+    padding: 20px;
+  }
+  
+  .cld-stat-value {
+    font-size: 1.5rem;
+  }
+  
+  .cld-comparison-list li {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,693 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Round');
+
+.it-page-container {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.it-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.it-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.it-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  animation: itFadeInUp 0.8s ease-out;
+}
+
+.it-hero-gradient {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.it-hero-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  animation: itFadeInUp 0.8s ease-out 0.2s both;
+}
+
+.it-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: itFadeInUp 0.8s ease-out 0.4s both;
+}
+
+.it-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.it-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.it-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: itFloat 6s infinite;
+}
+
+.it-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.it-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.it-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.it-services-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.it-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.it-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.it-section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.it-section-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.it-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.it-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.it-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.15);
+}
+
+.it-service-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.it-service-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.it-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.it-service-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.it-service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.it-feature-item {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.it-feature-check {
+  color: #41ef22;
+  font-size: 1.1rem;
+}
+
+.it-learn-more-btn {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.it-learn-more-btn:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateX(5px);
+}
+
+.it-learn-more-btn .material-icons-round {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.it-learn-more-btn:hover .material-icons-round {
+  transform: translateX(3px);
+}
+
+.it-solutions-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.it-solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.it-solution-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.it-solution-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.15);
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+}
+
+.it-solution-card:hover .it-solution-icon .material-icons-round,
+.it-solution-card:hover .it-solution-title,
+.it-solution-card:hover .it-solution-description {
+  color: white;
+}
+
+.it-solution-icon {
+  margin-bottom: 20px;
+}
+
+.it-solution-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: #5973c1;
+  transition: color 0.3s ease;
+}
+
+.it-solution-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a2e;
+  transition: color 0.3s ease;
+}
+
+.it-solution-description {
+  color: #666;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.it-technologies-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.it-technologies-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.it-tech-tag {
+  padding: 10px 25px;
+  background: white;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #5973c1;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.it-tech-tag:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(89, 115, 193, 0.3);
+}
+
+.it-benefits-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.it-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.it-benefit-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.it-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(89, 115, 193, 0.1);
+}
+
+.it-benefit-icon {
+  margin-bottom: 15px;
+}
+
+.it-benefit-icon .material-icons-round {
+  font-size: 2rem;
+  color: #5973c1;
+}
+
+.it-benefit-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.it-benefit-percentage {
+  margin: 20px 0;
+}
+
+.it-percentage-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #5973c1;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.it-percentage-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.it-percentage-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5973c1 0%, #41ef22 100%);
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+.it-percentage-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.it-benefit-description {
+  color: #666;
+  line-height: 1.5;
+  margin-top: 15px;
+}
+
+.it-testimonials-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.it-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.it-testimonial-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.it-testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(89, 115, 193, 0.15);
+}
+
+.it-testimonial-avatar {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.it-testimonial-rating {
+  color: #fbbf24;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.it-testimonial-content {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.it-testimonial-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.it-testimonial-position {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.it-support-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+}
+
+.it-support-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.it-support-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+
+.it-stat {
+  color: white;
+}
+
+.it-stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.it-stat-label {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.it-cta-section {
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.it-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.it-cta-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.it-cta-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+}
+
+.it-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.it-primary-btn,
+.it-secondary-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.it-primary-btn {
+  background: white;
+  color: #5973c1;
+}
+
+.it-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.it-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.it-secondary-btn:hover {
+  background: white;
+  color: #5973c1;
+  transform: translateY(-2px);
+}
+
+@keyframes itFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes itFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .it-hero-title {
+    font-size: 3rem;
+  }
+  
+  .it-section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .it-hero-section {
+    padding: 80px 20px;
+  }
+  
+  .it-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .it-hero-description {
+    font-size: 1rem;
+  }
+  
+  .it-section-title {
+    font-size: 1.8rem;
+  }
+  
+  .it-services-grid,
+  .it-solutions-grid,
+  .it-benefits-grid,
+  .it-testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .it-technologies-cloud {
+    gap: 10px;
+  }
+  
+  .it-tech-tag {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .it-support-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .it-stat-number {
+    font-size: 2rem;
+  }
+  
+  .it-cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .it-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .it-primary-btn,
+  .it-secondary-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .it-hero-section {
+    padding: 60px 20px;
+  }
+  
+  .it-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .it-service-card,
+  .it-solution-card,
+  .it-benefit-card,
+  .it-testimonial-card {
+    padding: 20px;
+  }
+  
+  .it-support-stats {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .it-stat-number {
+    font-size: 1.8rem;
+  }
+  
+  .it-percentage-value {
+    font-size: 1.5rem;
+  }
+}

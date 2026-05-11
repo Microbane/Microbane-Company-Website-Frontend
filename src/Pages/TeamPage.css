@@ -1,0 +1,846 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+.team-page-container {
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.team-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 6rem 5%;
+  text-align: center;
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.team-hero-title {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  animation: teamFadeInUp 0.8s ease;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.team-gradient-text {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+}
+.team-gradient-text2{
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+}
+.team-hero-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 3rem;
+  animation: teamFadeInUp 1s ease;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.team-hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  animation: teamFadeInUp 1.2s ease;
+}
+
+.team-hero-stat {
+  text-align: center;
+}
+
+.team-hero-stat-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.team-hero-stat-label {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.team-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.team-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: teamFloat 6s infinite;
+}
+
+.team-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.team-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.team-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.team-department-section {
+  padding: 4rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.team-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.team-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.team-section-header h2 {
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.team-section-header p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.team-department-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.team-department-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.team-department-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.2);
+}
+
+.team-card-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.team-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-department-card:hover .team-card-image {
+  transform: scale(1.1);
+}
+
+.team-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.team-department-card:hover .team-card-overlay {
+  opacity: 1;
+}
+
+.team-view-profile-btn {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  transform: scale(0.9);
+  opacity: 0;
+}
+
+.team-department-card:hover .team-view-profile-btn {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.team-view-profile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.team-view-profile-btn i {
+  font-size: 0.9rem;
+}
+
+.team-card-content {
+  padding: 1.8rem 1.5rem;
+  text-align: center;
+  background: white;
+}
+
+.team-member-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.team-member-position {
+  color: #5973c1;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.team-member-contact {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.team-contact-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(89, 115, 193, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5973c1;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.team-contact-icon:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.team-culture-section {
+  padding: 5rem 5%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.team-culture-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.team-culture-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.team-culture-content h2 {
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.team-culture-content p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.team-culture-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.team-culture-stat {
+  text-align: center;
+}
+
+.team-culture-stat-icon {
+  font-size: 2rem;
+  color: #5973c1;
+  margin-bottom: 1rem;
+}
+
+.team-culture-stat-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.3rem;
+}
+
+.team-culture-stat-label {
+  font-size: 0.9rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.team-culture-image {
+  width: 100%;
+}
+
+.team-culture-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  aspect-ratio: 1;
+}
+
+.team-grid-item {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-grid-item:hover {
+  transform: scale(1.05);
+}
+
+.team-culture-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-grid-item:hover .team-culture-img {
+  transform: scale(1.1);
+}
+
+.team-join-cta {
+  padding: 5rem 5%;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.team-join-cta-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.team-join-cta h2 {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.team-join-cta p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 2.5rem;
+}
+
+.team-join-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 1.2rem 3rem;
+  border-radius: 60px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.team-join-cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  background: #f5f5f5;
+}
+
+.team-member-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 2rem;
+  animation: teamFadeIn 0.3s ease;
+}
+
+.team-modal-content {
+  background: white;
+  border-radius: 30px;
+  max-width: 1000px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: teamSlideUp 0.3s ease;
+}
+
+.team-modal-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: rgba(0, 0, 0, 0.1);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.team-modal-close:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  transform: rotate(90deg);
+}
+
+.team-modal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+}
+
+.team-modal-image {
+  height: 100%;
+  min-height: 500px;
+  overflow: hidden;
+  border-radius: 30px 0 0 30px;
+}
+
+.team-modal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-modal-details {
+  padding: 3rem 3rem 3rem 1rem;
+}
+
+.team-modal-name {
+  font-size: 2.2rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.team-modal-position {
+  font-size: 1.2rem;
+  color: #5973c1;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(89, 115, 193, 0.1);
+}
+
+.team-modal-bio {
+  margin-bottom: 2rem;
+}
+
+.team-modal-bio h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin-bottom: 1rem;
+}
+
+.team-modal-bio h4 i {
+  color: #5973c1;
+}
+
+.team-modal-bio p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.team-modal-info-grid {
+  display: grid;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 15px;
+}
+
+.team-modal-info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.team-modal-info-item i {
+  width: 30px;
+  color: #5973c1;
+  font-size: 1.1rem;
+}
+
+.team-modal-info-item div {
+  flex: 1;
+}
+
+.team-modal-info-item strong {
+  display: block;
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 0.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.team-modal-info-item a {
+  color: #1a1a2e;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.team-modal-info-item a:hover {
+  color: #5973c1;
+}
+
+.team-modal-social {
+  margin-top: 2rem;
+}
+
+.team-modal-social h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  color: #1a1a2e;
+  margin-bottom: 1rem;
+}
+
+.team-modal-social h4 i {
+  color: #5973c1;
+}
+
+.team-modal-social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.team-modal-social-link {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.team-modal-social-link.team-linkedin {
+  background: #0077b5;
+}
+
+.team-modal-social-link.team-twitter {
+  background: #1da1f2;
+}
+
+.team-modal-social-link.team-github {
+  background: #333;
+}
+
+.team-modal-social-link.team-dribbble {
+  background: #ea4c89;
+}
+
+.team-modal-social-link.team-instagram {
+  background: #e4405f;
+}
+
+.team-modal-social-link:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes teamFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes teamFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes teamSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes teamFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .team-hero-title {
+    font-size: 3rem;
+  }
+
+  .team-hero-stats {
+    gap: 2rem;
+  }
+
+  .team-hero-stat-value {
+    font-size: 2rem;
+  }
+
+  .team-culture-container {
+    gap: 2rem;
+  }
+
+  .team-culture-content h2 {
+    font-size: 2rem;
+  }
+
+  .team-section-header h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-hero-section {
+    padding: 4rem 5%;
+    min-height: 400px;
+  }
+
+  .team-hero-title {
+    font-size: 2.2rem;
+  }
+
+  .team-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .team-hero-stats {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .team-department-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .team-culture-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .team-culture-stats {
+    justify-content: center;
+  }
+
+  .team-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-modal-image {
+    min-height: 300px;
+    border-radius: 30px 30px 0 0;
+  }
+
+  .team-modal-details {
+    padding: 2rem;
+  }
+
+  .team-modal-name {
+    font-size: 1.8rem;
+  }
+
+  .team-join-cta h2 {
+    font-size: 2rem;
+  }
+
+  .team-join-cta p {
+    font-size: 1rem;
+  }
+
+  .team-join-cta-button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  .team-section-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .team-section-header p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-hero-title {
+    font-size: 1.8rem;
+  }
+
+  .team-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .team-department-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-culture-stats {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .team-modal-details {
+    padding: 1.5rem;
+  }
+
+  .team-modal-name {
+    font-size: 1.5rem;
+  }
+
+  .team-modal-info-grid {
+    padding: 1rem;
+  }
+
+  .team-join-cta {
+    padding: 3rem 5%;
+  }
+
+  .team-join-cta h2 {
+    font-size: 1.5rem;
+  }
+
+  .team-section-header h2 {
+    font-size: 1.5rem;
+  }
+}

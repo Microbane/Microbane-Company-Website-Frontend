@@ -1,0 +1,755 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Round');
+
+.wm-maintenance-container {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.wm-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.wm-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.wm-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  animation: wmFadeInUp 0.8s ease-out;
+}
+
+.wm-hero-gradient {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.wm-hero-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  animation: wmFadeInUp 0.8s ease-out 0.2s both;
+}
+
+.wm-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: wmFadeInUp 0.8s ease-out 0.4s both;
+}
+
+.wm-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.wm-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.wm-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: wmFloat 6s infinite;
+}
+
+.wm-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.wm-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.wm-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.wm-stats-section {
+  padding: 60px 20px;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.wm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wm-stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.wm-stat-icon {
+  width: 60px;
+  height: 60px;
+  background: rgba(89, 115, 193, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.wm-stat-icon .material-icons-round {
+  font-size: 2rem;
+  color: #5973c1;
+}
+
+.wm-stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #5973c1;
+  margin-bottom: 5px;
+}
+
+.wm-stat-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.wm-services-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.wm-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.wm-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.wm-section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.wm-section-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.wm-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wm-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wm-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.15);
+}
+
+.wm-service-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.wm-service-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.wm-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.wm-service-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.wm-service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.wm-feature-item {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wm-feature-check {
+  color: #41ef22;
+  font-size: 1.1rem;
+}
+
+.wm-plans-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.wm-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wm-plan-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 40px 30px;
+  position: relative;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.wm-plan-card.wm-recommended {
+  background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+  border: 2px solid #5973c1;
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(89, 115, 193, 0.2);
+}
+
+.wm-plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.wm-recommended-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.wm-plan-icon {
+  width: 70px;
+  height: 70px;
+  background: rgba(89, 115, 193, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.wm-plan-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: #5973c1;
+}
+
+.wm-plan-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.wm-plan-price {
+  margin-bottom: 25px;
+}
+
+.wm-price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #5973c1;
+}
+
+.wm-period {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.wm-plan-features {
+  list-style: none;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.wm-plan-feature-item {
+  margin-bottom: 12px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wm-plan-check {
+  color: #41ef22;
+  font-size: 1rem;
+}
+
+.wm-plan-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.wm-plan-btn.wm-primary {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+}
+
+.wm-plan-btn.wm-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(89, 115, 193, 0.3);
+}
+
+.wm-plan-btn.wm-secondary {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+}
+
+.wm-plan-btn.wm-secondary:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
+.wm-benefits-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.wm-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wm-benefit-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wm-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.wm-benefit-icon {
+  width: 70px;
+  height: 70px;
+  background: rgba(89, 115, 193, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.wm-benefit-icon .material-icons-round {
+  font-size: 2rem;
+  color: #5973c1;
+}
+
+.wm-benefit-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a2e;
+}
+
+.wm-benefit-description {
+  color: #666;
+  line-height: 1.5;
+}
+
+.wm-issues-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.wm-issues-table-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.wm-issues-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wm-issues-table thead {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+}
+
+.wm-issues-table th,
+.wm-issues-table td {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+.wm-issues-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.wm-issues-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.wm-severity-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.wm-severity-badge.wm-critical {
+  background: #fee;
+  color: #e74c3c;
+}
+
+.wm-severity-badge.wm-high {
+  background: #ffe6e6;
+  color: #f39c12;
+}
+
+.wm-severity-badge.wm-medium {
+  background: #e8f5e9;
+  color: #27ae60;
+}
+
+.wm-process-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.wm-process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wm-process-step {
+  text-align: center;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wm-process-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.wm-step-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  transition: all 0.3s ease;
+}
+
+.wm-process-step:hover .wm-step-number {
+  transform: scale(1.1);
+}
+
+.wm-process-step h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #1a1a2e;
+}
+
+.wm-process-step p {
+  color: #666;
+  line-height: 1.5;
+}
+
+.wm-cta-section {
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.wm-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.wm-cta-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.wm-cta-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+}
+
+.wm-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.wm-primary-btn,
+.wm-secondary-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.wm-primary-btn {
+  background: white;
+  color: #5973c1;
+}
+
+.wm-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.wm-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.wm-secondary-btn:hover {
+  background: white;
+  color: #5973c1;
+  transform: translateY(-2px);
+}
+
+@keyframes wmFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wmFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .wm-hero-title {
+    font-size: 3rem;
+  }
+  
+  .wm-section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .wm-hero-section {
+    padding: 80px 20px;
+  }
+  
+  .wm-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .wm-hero-description {
+    font-size: 1rem;
+  }
+  
+  .wm-section-title {
+    font-size: 1.8rem;
+  }
+  
+  .wm-services-grid,
+  .wm-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .wm-plans-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .wm-plan-card.wm-recommended {
+    transform: scale(1);
+  }
+  
+  .wm-process-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .wm-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .wm-cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .wm-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .wm-primary-btn,
+  .wm-secondary-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .wm-issues-table th,
+  .wm-issues-table td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .wm-hero-section {
+    padding: 60px 20px;
+  }
+  
+  .wm-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .wm-service-card,
+  .wm-benefit-card,
+  .wm-plan-card,
+  .wm-process-step {
+    padding: 20px;
+  }
+  
+  .wm-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .wm-price {
+    font-size: 2rem;
+  }
+  
+  .wm-stat-value {
+    font-size: 1.5rem;
+  }
+}

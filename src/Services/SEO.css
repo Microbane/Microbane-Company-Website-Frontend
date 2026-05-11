@@ -1,0 +1,876 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Round');
+
+.seo-page-container {
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.seo-hero-section {
+  position: relative;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.seo-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.seo-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 20px;
+  animation: seoFadeInUp 0.8s ease-out;
+}
+
+.seo-hero-gradient {
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.seo-hero-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+  line-height: 1.6;
+  animation: seoFadeInUp 0.8s ease-out 0.2s both;
+}
+
+.seo-cta-button {
+  background: white;
+  color: #5973c1;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: seoFadeInUp 0.8s ease-out 0.4s both;
+}
+
+.seo-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.seo-hero-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.seo-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: seoFloat 6s infinite;
+}
+
+.seo-shape-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  left: -50px;
+  animation-delay: 0s;
+}
+
+.seo-shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.seo-shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 4s;
+}
+
+.seo-rankings-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.seo-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.seo-section-tag {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.seo-section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+}
+
+.seo-section-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.seo-rankings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-ranking-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 40px 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.seo-ranking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.seo-ranking-position {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #5973c1;
+  margin-bottom: 10px;
+}
+
+.seo-ranking-percentage {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.seo-ranking-description {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.seo-services-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.seo-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.seo-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(89, 115, 193, 0.15);
+}
+
+.seo-service-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.seo-service-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.seo-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.seo-service-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.seo-service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.seo-feature-item {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.seo-feature-check {
+  color: #41ef22;
+  font-size: 1.1rem;
+}
+
+.seo-learn-more-btn {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.seo-learn-more-btn:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateX(5px);
+}
+
+.seo-learn-more-btn .material-icons-round {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.seo-learn-more-btn:hover .material-icons-round {
+  transform: translateX(3px);
+}
+
+.seo-metrics-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  color: white;
+}
+
+.seo-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-metric-card {
+  text-align: center;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.seo-metric-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.seo-metric-icon {
+  margin-bottom: 15px;
+}
+
+.seo-metric-icon .material-icons-round {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.seo-metric-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.seo-metric-label {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.seo-strategies-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.seo-strategies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-strategy-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.seo-strategy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.seo-strategy-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #5973c1;
+}
+
+.seo-strategy-description {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.seo-strategy-steps {
+  list-style: none;
+}
+
+.seo-strategy-steps li {
+  margin-bottom: 10px;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.seo-step-marker {
+  color: #41ef22;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.seo-tools-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.seo-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.seo-tool-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.seo-tool-card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(89, 115, 193, 0.1);
+}
+
+.seo-tool-icon .material-icons-round {
+  font-size: 2rem;
+  color: #5973c1;
+}
+
+.seo-tool-info {
+  flex: 1;
+}
+
+.seo-tool-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1a1a2e;
+}
+
+.seo-tool-category {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.seo-tool-price {
+  font-weight: 600;
+  color: #5973c1;
+}
+
+.seo-packages-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.seo-packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-package-card {
+  background: #f8f9fa;
+  border-radius: 20px;
+  padding: 40px 30px;
+  position: relative;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.seo-package-card.seo-recommended {
+  background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+  border: 2px solid #5973c1;
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(89, 115, 193, 0.2);
+}
+
+.seo-package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.seo-recommended-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.seo-package-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+}
+
+.seo-package-price {
+  margin-bottom: 25px;
+}
+
+.seo-price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #5973c1;
+}
+
+.seo-period {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.seo-package-features {
+  list-style: none;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.seo-package-features li {
+  margin-bottom: 12px;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.seo-package-check {
+  color: #41ef22;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.seo-package-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.seo-package-btn.seo-primary {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+}
+
+.seo-package-btn.seo-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(89, 115, 193, 0.3);
+}
+
+.seo-package-btn.seo-secondary {
+  background: transparent;
+  color: #5973c1;
+  border: 2px solid #5973c1;
+}
+
+.seo-package-btn.seo-secondary:hover {
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
+.seo-testimonials-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.seo-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-testimonial-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.seo-testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.seo-testimonial-quote {
+  font-size: 4rem;
+  color: #5973c1;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  opacity: 0.2;
+  font-family: serif;
+}
+
+.seo-testimonial-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.seo-testimonial-result {
+  display: inline-block;
+  background: linear-gradient(135deg, #5973c1, #41ef22);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.seo-testimonial-rating {
+  color: #fbbf24;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.seo-testimonial-author strong {
+  display: block;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.seo-testimonial-author span {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.seo-process-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.seo-process-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.seo-process-step {
+  text-align: center;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.seo-process-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(89, 115, 193, 0.1);
+}
+
+.seo-step-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #5973c1;
+  margin-bottom: 15px;
+}
+
+.seo-process-step h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #1a1a2e;
+}
+
+.seo-process-step p {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.seo-cta-section {
+  background: linear-gradient(135deg, #5973c1 0%, #41ef22 100%);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.seo-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.seo-cta-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.seo-cta-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 30px;
+}
+
+.seo-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.seo-primary-btn,
+.seo-secondary-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.seo-primary-btn {
+  background: white;
+  color: #5973c1;
+}
+
+.seo-primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: #f5f5f5;
+}
+
+.seo-secondary-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.seo-secondary-btn:hover {
+  background: white;
+  color: #5973c1;
+  transform: translateY(-2px);
+}
+
+@keyframes seoFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes seoFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .seo-hero-title {
+    font-size: 3rem;
+  }
+  
+  .seo-section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .seo-hero-section {
+    padding: 80px 20px;
+  }
+  
+  .seo-hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .seo-hero-description {
+    font-size: 1rem;
+  }
+  
+  .seo-section-title {
+    font-size: 1.8rem;
+  }
+  
+  .seo-services-grid,
+  .seo-strategies-grid,
+  .seo-testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .seo-rankings-grid,
+  .seo-metrics-grid,
+  .seo-packages-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .seo-package-card.seo-recommended {
+    transform: scale(1);
+  }
+  
+  .seo-process-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .seo-cta-title {
+    font-size: 1.8rem;
+  }
+  
+  .seo-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .seo-primary-btn,
+  .seo-secondary-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .seo-tools-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .seo-hero-section {
+    padding: 60px 20px;
+  }
+  
+  .seo-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .seo-service-card,
+  .seo-strategy-card,
+  .seo-package-card,
+  .seo-testimonial-card,
+  .seo-process-step,
+  .seo-ranking-card,
+  .seo-metric-card,
+  .seo-tool-card {
+    padding: 20px;
+  }
+  
+  .seo-ranking-position {
+    font-size: 2rem;
+  }
+  
+  .seo-ranking-percentage {
+    font-size: 1.5rem;
+  }
+  
+  .seo-metric-value {
+    font-size: 1.8rem;
+  }
+  
+  .seo-price {
+    font-size: 1.5rem;
+  }
+}
